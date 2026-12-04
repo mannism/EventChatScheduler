@@ -1,3 +1,10 @@
+## [2.5.7](https://github.com/mannism/EventChatScheduler/compare/v2.5.6...v2.5.7) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** bump next, zod and transitives to clear production audit findings ([#56](https://github.com/mannism/EventChatScheduler/issues/56)) ([65a7eaf](https://github.com/mannism/EventChatScheduler/commit/65a7eafafe18bcacc511499732a4f263ebae9ad3))
+
 ## [2.5.6](https://github.com/mannism/EventChatScheduler/compare/v2.5.5...v2.5.6) (2026-06-16)
 
 
